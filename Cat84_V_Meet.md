@@ -3,7 +3,7 @@
 ### Event Time: TBD
 
 ## Meeting Minutes: Sept 5
-* Nitin: 
+* Nitin: <br \>
 ** Follow up with Ejaz for Creative
 * Anjali: 
 ** Send out CatCol SS. 
