@@ -2,20 +2,20 @@
 ### Event Date: Sept 27th 2020
 ### Event Time: TBD
 
-## Meeting Minutes: Sept 12
+#### Meeting Minutes: Sept 12
 * New ideas: Picture Collage '84 and '20
 * Deadline approaching soon. Need to act.
 
-## Meeting Minutes: Sept 5
+#### Meeting Minutes: Sept 5
 1. Nitin:.
    - Follow up with Ejaz for Creative
-2. Anjali: 
-** Inquire on Zoom License for 90 mins duration
-** Send out CatCol SS. 
-** Prepare for Event broadcast on WhatsApp
-3. Dheeraj: 
-** Contact Prits for Moderator. 
-** Prepare script
+2. Anjali:. 
+   - Inquire on Zoom License for 90 mins duration
+   - Send out CatCol SS. 
+   - Prepare for Event broadcast on WhatsApp
+3. Dheeraj:. 
+   - Contact Prits for Moderator. 
+   - Prepare script
 4. Sandeep: 
 ** Check on Zoom Polling feature. 
 ** Parse CatCol database
