@@ -1,6 +1,20 @@
 # Event: Cat84_V_Meet
-### Event Date: TBD
+### Event Date: Sept 27th 2020
 ### Event Time: TBD
+
+## Meeting Minutes: Sept 5
+* Nitin: 
+** Follow up with Ejaz for Creative
+* Anjali: 
+** Send out CatCol SS. 
+** Prepare for Event broadcast on WhatsApp
+* Dheeraj: 
+** Contact Prits for Moderator. 
+** Prepare script
+* Sandeep: 
+** Check on Zoom Polling feature. 
+** Parse CatCol database
+
 
 ### Virtual Event Platform: Zoom
 
