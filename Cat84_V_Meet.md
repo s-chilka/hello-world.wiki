@@ -7,8 +7,8 @@
 * Deadline approaching soon. Need to act.
 
 ## Meeting Minutes: Sept 5
-1. Nitin: <br />
-** Follow up with Ejaz for Creative
+1. Nitin:.
+   - Follow up with Ejaz for Creative
 2. Anjali: 
 ** Inquire on Zoom License for 90 mins duration
 ** Send out CatCol SS. 
