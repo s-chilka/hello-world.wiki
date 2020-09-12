@@ -4,7 +4,7 @@
 
 ## Meeting Minutes: Sept 5
 * Nitin: <br />
-** Follow up with Ejaz for Creative
+- Follow up with Ejaz for Creative
 * Anjali: 
 ** Send out CatCol SS. 
 ** Prepare for Event broadcast on WhatsApp
