@@ -1,6 +1,7 @@
 # Event: Cat84_V_Meet
 ### Event Date: Sept 27th 2020
 ### Event Time: TBD
+### Virtual Event Platform: Zoom
 
 #### Meeting Minutes: Sept 12
 * New ideas: Picture Collage '84 and '20
@@ -17,17 +18,12 @@
    - Contact Prits for Moderator. 
    - Prepare script
 4. Sandeep: 
-** Check on Zoom Polling feature. 
-** Parse CatCol database
+   - Check on Zoom Polling feature. 
+   - Parse CatCol database
 
 
-### Virtual Event Platform: Zoom
 
-## Planning Committee Volunteers
-* Nitin
-* Anjali
-* Dheeraj
-* Sandeep
+
 
 ### Initial Program Proposal:
 
