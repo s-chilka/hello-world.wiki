@@ -3,17 +3,17 @@
 ### Event Time: TBD
 
 ## Meeting Minutes: Sept 5
-* Nitin: <br />
-- Follow up with Ejaz for Creative
-* Anjali: 
-** Send out CatCol SS. 
-** Prepare for Event broadcast on WhatsApp
-* Dheeraj: 
-** Contact Prits for Moderator. 
-** Prepare script
-* Sandeep: 
-** Check on Zoom Polling feature. 
-** Parse CatCol database
+1. Nitin: <br />
+* Follow up with Ejaz for Creative
+2. Anjali: 
+* Send out CatCol SS. 
+* Prepare for Event broadcast on WhatsApp
+3. Dheeraj: 
+* Contact Prits for Moderator. 
+* Prepare script
+4. Sandeep: 
+* Check on Zoom Polling feature. 
+* Parse CatCol database
 
 
 ### Virtual Event Platform: Zoom
