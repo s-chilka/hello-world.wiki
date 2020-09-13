@@ -20,8 +20,9 @@
    - Initial Proposal Moderator script (Prits)
 4. Sandeep: 
    - Provide inital Event Flyer to Dhiraj
-   - Check on Zoom Polling feature. 
    - Parse CatCol database
+   - Check Google Forms
+   - Send out database to Anjali
 5. Ejaz:
    - Video + Graphics proposal
 6. Keyan:
