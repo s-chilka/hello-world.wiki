@@ -3,28 +3,29 @@
 
 # Event: Cat84_V_Meet
 ### Event Date: Sept 27th 2020
-### Event Time: TBD
+### Event Time: 9 AM IST
 ### Virtual Event Platform: Zoom
 
-#### Meeting Minutes: Sept 12
-* New ideas: Picture Collage '84 and '20
-* Deadline approaching soon. Need to act.
+## Next Meeting on Zoom (Organizer: Anjali)
 
-#### Meeting Minutes: Sept 5
+#### Meeting Minutes: Sept 12
 1. Nitin:.
-   - Follow up with Ejaz for Creative
+   - Contact US/CA Folks to attend event
 2. Anjali:. 
-   - Inquire on Zoom License for 90 mins duration
-   - Send out CatCol SS. 
-   - Prepare for Event broadcast on WhatsApp
+   - Inquire on Zoom License
+   - Send out detailed SS 
+   - Google Forms (Collab Sandeep)
 3. Dheeraj:. 
-   - Contact Prits for Moderator. 
-   - Prepare script
+   - Event Flyer broadcast 
+   - Initial Proposal Moderator script (Prits)
 4. Sandeep: 
+   - Provide inital Event Flyer to Dhiraj
    - Check on Zoom Polling feature. 
    - Parse CatCol database
-
-
+5. Ejaz:
+   - Video + Graphics proposal
+6. Keyan:
+   - Event Messaging
 
 
 
