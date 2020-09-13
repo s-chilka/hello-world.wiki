@@ -11,6 +11,7 @@
 #### Meeting Minutes: Sept 12
 1. Nitin:.
    - Contact US/CA Folks to attend event
+   - Identify Contact for Australia
 2. Anjali:. 
    - Inquire on Zoom License
    - Send out detailed SS 
