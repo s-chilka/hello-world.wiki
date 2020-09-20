@@ -18,8 +18,8 @@
 3. Dheeraj:. 
    - Broadcast to the WA group: Flyer Image, directions to download WA, ask them to respond to survey sent out by Anjali 
 4. Sandeep: 
-   - Send out Google Forms Survey to Anjali
-   - Provide analytics to Prits/Dhiraj to incorporate into script
+   - Send out Google Forms Survey to Anjali (DONE)
+   - Provide analytics to Prits/Dhiraj to incorporate into script (WIP: Awaiting survey Response)
 5. Ejaz:
    - Work on logo
    - Collaborate with Priths/Sandeep on Short Video
