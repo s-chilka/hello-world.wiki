@@ -24,7 +24,7 @@
    - Work on logo
    - Collaborate with Priths/Sandeep on Short Video
 
-# Note: This in reality is a highly orchestrated actual show else it will result in cacophony.
+# Note: This in reality is a highly orchestrated show, lets prevent cacophony.
 
 ### Roles on day of Event:
 * Priths: Main Moderator
