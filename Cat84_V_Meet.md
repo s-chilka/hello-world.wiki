@@ -13,7 +13,7 @@
    - Event promoters. Currently not much talk on WA group. We need all members to attend.
 2. Anjali:. 
    - Zoom Event setup for Sept 27th
-   - Sync with Keya/Nitin on event promotion 
+   - Sync with Keyan/Nitin on event promotion 
    - Send out Google Forms from Sandeep
 3. Dheeraj:. 
    - Broadcast to the WA group: Flyer Image, directions to download WA, ask them to respond to survey sent out by Anjali 
