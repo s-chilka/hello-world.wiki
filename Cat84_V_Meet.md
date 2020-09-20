@@ -6,48 +6,39 @@
 ### Event Time: 9 AM IST
 ### Virtual Event Platform: Zoom
 
-## Next Meeting on Zoom (Organizer: Anjali)
+## Next Sync Meet: Wed 24th. (Organizer Anjali)
 
-#### Meeting Minutes: Sept 12
-1. Nitin:.
-   - Contact US/CA Folks to attend event
-   - Identify Contact for Australia
+#### Meeting Minutes: Sept 20
+1. Keyan/Nitin:.
+   - Event promoters. Currently not much talk on WA group. We need all members to attend.
 2. Anjali:. 
-   - Inquire on Zoom License
-   - Send out detailed SS 
-   - Google Forms (Collab Sandeep)
+   - Zoom Event setup for Sept 27th
+   - Sync with Keya/Nitin on event promotion 
+   - Send out Google Forms from Sandeep
 3. Dheeraj:. 
-   - Event Flyer broadcast 
-   - Initial Proposal Moderator script (Prits)
+   - Broadcast to the WA group: Flyer Image, directions to download WA, ask them to respond to survey sent out by Anjali 
 4. Sandeep: 
-   - Provide inital Event Flyer to Dhiraj
-   - Parse CatCol database
-   - Check Google Forms
-   - Send out database to Anjali
+   - Send out Google Forms Survey to Anjali
+   - Provide analytics to Prits/Dhiraj to incorporate into script
 5. Ejaz:
-   - Video + Graphics proposal
-6. Keyan:
-   - Event Messaging
+   - Work on logo
+   - Collaborate with Priths/Sandeep on Short Video
 
+# Note: This in reality is a highly orchestrated actual show else it will result in cacophony.
 
+### Roles on day of Event:
+* Priths: Main Moderator
+* Dhiraj: Assist priths with incoming Q&A messaging
+* Anjali: Control zoom features: muting, sound and center staging
 
-### Initial Program Proposal:
+#### Total Program Time: ~90 mins
+1. Participants Settling In (5 Mins) --> Anjali
+2. Moderators Welcome Message (5 Mins) --> Priths
+3. Short Video (2 mins) --> Anjali
+3. Main Program (30 Mins) --> Priths
+   - A: TBD (10 mins)
+   - B: TBD (10 mins)
+   - C: Song from Balvalli (5 mins)
+4. Q & A + audience interaction until wrap up time (10 mins) --> Priths/Dhiraj
+5. Closing Message (5 Mins) --> Priths
 
-#### Total Program Time: 90 mins
-
-1. Participants Settling In (5 Mins)
-2. Moderators Welcome Message (5 Mins)
-3. **Condolences (TBD)
-4. Main Program (60 Mins)
-5. Some Videos
-6. Closing Message (10 Mins)
-
-#### Some tasks that volunteers can start working on
-* Add volunteers
-* Nominate an Event Coordinator
-* Prepare Event Flyer
-* Prepare list of 84 batch and locate where they currently are and how they can be reached
-* Need a person who can coordinate Zoom Live Event
-* Select 3 viable candidates for on stage guest
-* Get Guest background
-* Prepare Moderators script
