@@ -1,3 +1,35 @@
+# Anu Timeline 2021:
+## Summer June - Aug
+* Narrow down 10-12 Schools
+* Setup Common Application Account
+* Apply for SAT/ACT
+* Schedule Campus Visits: use the idle months of summer to visit some of the campuses on your list. Almost any college will be conducting tours throughout the summer.
+## September
+* Meet Guidance Counselor
+* Letters Of Recommendation
+* SAT/ACT Exam
+* Request Applications
+* College Essay
+* Grades & Extracurricular Activities
+## October 
+* Narrow Your College List
+* Work On Application
+* Attend College Fairs: Most colleges and universities host college fairs in the fall. These days, most schools also offer virtual fairs online. Find out the fair schedule of each school on your list and take advantage of this opportunity. It will reveal a lot about each school.
+* High School Transcript
+* SAT/ACT Test Scores
+* Apply Early
+## November - December:
+* Financial Aid & Scholarship
+* Application Submission
+## February- March 2022
+* Application Confirmations from Colleges
+* Financial Aid: You submitted your FAFSA in December, and by now you should be receiving a Student Aid Report, or SAR. Review this carefully and verify that everything is accurate. Discrepancies on this form may result in the loss of thousands of dollars in financial aid.
+* Acceptance letters – Acceptance, rejection and waitlist letters may start arriving as early as February or March. In most cases, you will have until the end of April to make a decision. If you haven't received any letters yet, don't worry. It is common for letters to go out in April.
+
+
+
+
+
 ### Application Timelines?
 * Normal Enrollment: The majority of students apply to college in January or February of their senior year to meet regular decision deadlines. They hear back in April and choose a college by the national response date of May 1. 
 * Early Decision: Other students might apply in November with early decision or early action, or through a range of time with rolling admissions. ED admissions decisions often come out in December. However, students should be aware that ED acceptances are binding, meaning an applicant must enroll if offered admission.
