@@ -1,4 +1,4 @@
-# Anu Timeline 2021:
+# Anu Timeline 2021-22:
 ## Summer June - Aug
 * Narrow down 10-12 Schools
 * Setup Common Application Account
@@ -25,7 +25,17 @@
 * Application Confirmations from Colleges
 * Financial Aid: You submitted your FAFSA in December, and by now you should be receiving a Student Aid Report, or SAR. Review this carefully and verify that everything is accurate. Discrepancies on this form may result in the loss of thousands of dollars in financial aid.
 * Acceptance letters – Acceptance, rejection and waitlist letters may start arriving as early as February or March. In most cases, you will have until the end of April to make a decision. If you haven't received any letters yet, don't worry. It is common for letters to go out in April.
-
+## April:
+* Final decision. Notify College
+## May & June:
+* Deposit deadline
+* Final transcripts
+* AP exams – If you've been taking AP classes in high school, you'll be taking your national exams at the end of the school year. This is a huge opportunity that you shouldn't let go to waste. A high score or 4 or 5 on your AP exam will translate to college credit. Some students begin college with much of their freshman requirements fulfilled through AP credits.
+* Thank you letters – You didn't get here by yourself. Chances are there were many people who helped with your college applications. Take the time to write personalized thank you letters, especially to guidance counselors and teachers who wrote letters of recommendation. They will appreciate the gratitude and will be happy to know where you enrolled.
+## Summer before college:
+* Housing
+* Choose Room Mate
+* Register for Classes
 
 
 
