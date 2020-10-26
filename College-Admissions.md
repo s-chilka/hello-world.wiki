@@ -36,9 +36,9 @@
 * Housing
 * Choose Room Mate
 * Register for Classes
-<\br>
-<\br>
-
+<br />
+<br />
+<br />
 
 
 ### Application Timelines?
