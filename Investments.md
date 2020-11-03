@@ -1,2 +1,2 @@
 ## Bonds
-* [How Bonds Work](https://www.getsmarteraboutmoney.ca/invest/investment-products/bonds/how-bonds-work/#:~:text=When%20you%20buy%20a%20bond,investment%20trusts%20and%20government%20bodies.&text=In%20return%2C%20the%20issuer%20pays,becomes%20due%20(the%20maturity%20date)
+* [How Bonds Work] (https://www.getsmarteraboutmoney.ca/invest/investment-products/bonds/how-bonds-work/#:~:text=When%20you%20buy%20a%20bond,investment%20trusts%20and%20government%20bodies.&text=In%20return%2C%20the%20issuer%20pays,becomes%20due%20(the%20maturity%20date)
