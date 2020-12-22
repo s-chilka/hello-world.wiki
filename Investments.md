@@ -1,3 +1,6 @@
+## College 529
+* [Contributions & Taxes](https://www.merrilledge.com/article/using-529-plans-invest-for-college)
+
 ## Articles
 * [Dangers Of Passive Investing](https://seekingalpha.com/article/4394951-tesla-lays-bare-dangers-of-passive-investing)
 
