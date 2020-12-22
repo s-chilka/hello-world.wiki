@@ -1,4 +1,5 @@
 ## College 529
+* Contributions are considered as Gift Tax. Limit to $15,000 ($30,000 for a couple)
 * [Contributions & Taxes](https://www.merrilledge.com/article/using-529-plans-invest-for-college)
 
 ## Articles
